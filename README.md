@@ -7,7 +7,6 @@
 <br />
 
 <a href="https://fuegowork.dev"><img src="https://img.shields.io/badge/fuegowork.dev-FF5A2D?style=for-the-badge&logo=safari&logoColor=white" alt="fuegowork.dev" /></a>
-<a href="https://github.com/bjjlops/workloop"><img src="https://img.shields.io/badge/Workloop-171A1F?style=for-the-badge&logo=github&logoColor=white" alt="Workloop on GitHub" /></a>
 <a href="https://www.linkedin.com/in/diego-lopez-cs"><img src="https://img.shields.io/badge/LinkedIn-171A1F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:diegojames2003@gmail.com"><img src="https://img.shields.io/badge/Email-171A1F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
