@@ -1,7 +1,7 @@
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/profile-compact.svg">
-    <img src="./assets/profile-hero.svg" width="100%" alt="Diego Lopez — Cybersecurity, software and AI">
+    <img src="./assets/profile-skyline.svg" width="100%" alt="Diego Lopez — Cybersecurity, software and AI">
   </picture>
 </p>
 
